@@ -31,11 +31,6 @@
   text-decoration: none;
 }
 
-.header__logo {
-  height: 148px;
-  width: 105px;
-}
-
 .header__logo-image {
   width: 148px;
   height: 105px;
@@ -152,7 +147,6 @@
 
 .lots {
   min-height: 723px;
-  width: 1052px;
   margin: 180px 24px 0;
 }
 
