@@ -5,8 +5,6 @@
   grid-template-columns: 1fr min-content 1fr;
   align-items: center;
 
-  width: 1100px;
-
   padding: 92px 50px 96px 50px;
 }
 
@@ -67,7 +65,6 @@
 .cover {
   position: relative;
 
-  width: 1100px;
   min-height: 757px;
 
   background-image: url(/images/cover.jpg);
@@ -250,7 +247,6 @@
   display: grid;
   grid-template-columns: 334px 2fr;
   margin: 120px 24px 0;
-  width: 1052px;
 }
 
 .about__logo {
@@ -300,7 +296,6 @@
 
 /*СТИЛИ ФУТЕРА*/
 .footer {
-  width: 1100px;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   padding: 0 50px 82px 50px;
