@@ -1,1 +1,365 @@
-/* место для вашего кода */
+/*СТИЛИ ШАПКИ*/
+
+.header {
+  display: grid;
+  grid-template-columns: 1fr min-content 1fr;
+  align-items: center;
+
+  width: 1100px;
+
+  padding: 92px 50px 96px 50px;
+}
+
+.header__menu {
+  display: flex;
+  gap: 31px;
+
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 21px;
+}
+
+.header__links-list {
+  list-style: circle;
+}
+
+.header__link {
+  border-bottom: 1px solid black;
+  text-decoration: none;
+}
+
+.header__link_active {
+  list-style: none;
+  text-decoration: none;
+}
+
+.header__logo {
+}
+
+.header__logo-image {
+  width: 148px;
+  height: 105px;
+}
+
+.address {
+  display: flex;
+  flex-direction: column;
+
+  max-width: 240px;
+
+  align-items: flex-start;
+  justify-self: end;
+
+  overflow-wrap: break-word;
+
+  font-style: normal;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 25px;
+
+  text-decoration: none;
+}
+
+/*СТИЛИ ВХОДНОЙ СЕКЦИИ*/
+
+.cover {
+  position: relative;
+
+  width: 1100px;
+  min-height: 757px;
+
+  background-image: url(/images/cover.jpg);
+  background-size: cover;
+  background-position: center;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+
+  background-color: rgb(0 0 0 / 0.6);
+}
+
+.cover__title {
+  position: absolute;
+  inset: 165px 50px 50px;
+  z-index: 1;
+
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.aligned-text {
+  font-style: normal;
+  font-weight: 700;
+  font-size: 100px;
+  line-height: 115%;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+
+.aligned-text_left {
+  text-align: left;
+}
+
+.aligned-text_center {
+  text-align: center;
+}
+
+.aligned-text_right {
+  text-align: right;
+}
+
+.cover__description {
+  position: absolute;
+  inset: 656px 50px 50px 50px;
+  z-index: 1;
+
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cover__description-text {
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 28px;
+  text-transform: uppercase;
+  color: #ffffff;
+
+  word-spacing: 18px;
+}
+
+.bet-button {
+  padding: 12px 32px;
+
+  border: 1px solid white;
+
+  background-color: transparent;
+  color: #ffffff;
+
+  font-weight: 500;
+  font-size: 22px;
+  line-height: 26px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+/*СТИЛИ СЕКЦИИ КАРТОЧЕК*/
+
+.lots {
+  min-height: 723px;
+  width: 1052px;
+  margin: 180px 24px 0;
+}
+
+.lots__heading {
+  margin-left: 40px;
+  margin-bottom: 27px;
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 47px;
+  text-transform: uppercase;
+  color: #000000;
+}
+
+.lots__card-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  list-style: none;
+}
+
+.lots__card-list-item {
+  width: 334px;
+  min-height: 596px;
+}
+
+.card-link {
+  height: 100%;
+  text-decoration: none;
+}
+
+.card {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+}
+
+.card_type_film {
+  background-image: url(/images/card-lot-01.jpg);
+  background-size: cover;
+  background-position: center;
+}
+
+.card_type_book {
+  background-image: url(/images/card-lot-02.jpg);
+  background-size: cover;
+  background-position: center;
+}
+
+.card_type_picture {
+  background-image: url(/images/card-lot-03.jpg);
+  background-size: cover;
+  background-position: center;
+}
+
+.card__title {
+  padding: 48px 40px 0;
+  font-weight: 700;
+  font-size: 22px;
+  line-height: 120%;
+  text-decoration: underline;
+  text-transform: uppercase;
+  color: #ffffff;
+  z-index: 1;
+}
+
+.card__text {
+  padding: 0 40px 48px;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 120%;
+  color: #ffffff;
+  z-index: 1;
+}
+
+.lots__look-more-link {
+  display: inline-block;
+  margin-top: 30px;
+  margin-left: 40px;
+  text-decoration: none;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 23px;
+  color: #000000;
+  border-bottom: 1px solid black;
+}
+
+/*СТИЛИ ИНФО-СЕКЦИИ*/
+
+.about {
+  display: grid;
+  grid-template-columns: 334px 2fr;
+  margin: 120px 24px 0;
+  width: 1052px;
+}
+
+.about__column {
+}
+
+.about__logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 35px;
+  margin-left: 47px;
+  height: 240px;
+  width: 240px;
+  background-color: #000000;
+  border-radius: 100%;
+}
+
+.about__logo-image {
+  height: 114px;
+  width: 148px;
+  background-image: url();
+}
+
+.about__description-text {
+  display: flex;
+  flex-direction: column;
+  gap: 100px;
+  width: 693px;
+  min-height: 449px;
+  margin-top: 133px;
+}
+
+.about__title {
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 47px;
+  text-transform: uppercase;
+  color: #000000;
+}
+
+.about__text {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 24px;
+  color: #000000;
+}
+
+/*СТИЛИ ФУТЕРА*/
+.footer {
+  width: 1100px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  padding: 0 50px 82px 50px;
+  margin-top: 180px;
+}
+
+.footer__address {
+  display: flex;
+  flex-direction: column;
+  max-width: 240px;
+  justify-self: flex-start;
+  overflow-wrap: break-word;
+  align-items: flex-start;
+  font-style: normal;
+}
+
+.footer__menu {
+  justify-self: center;
+}
+
+.footer__menu-list {
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+  align-items: center;
+}
+
+.footer__menu-list-item {
+  font-style: normal;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 21px;
+  text-align: center;
+  color: #000000;
+}
+
+.footer__menu-link {
+  text-decoration: none;
+  border-bottom: 1px solid black;
+}
+
+.footer__menu-link_active {
+  text-decoration: none;
+}
+
+.footer__social-list {
+  display: flex;
+  list-style: none;
+  justify-content: flex-end;
+  align-items: start;
+  gap: 48px;
+}
+
+.footer__social-list-item {
+  height: 48px;
+  width: 48px;
+}
+
+/* честно говоря, так и не понял, зачем этот класс, он никак не стилизуется, но на всякий случай класс назначил */
+.footer__social-link {
+}
