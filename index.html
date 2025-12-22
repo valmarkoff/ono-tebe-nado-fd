@@ -13,7 +13,7 @@
     <header class="header">
       <nav>
         <ul class="header__menu">
-          <li class="header__links-list header__link_plain">
+          <li class="header__links-list header__links-list__no-bullit">
             <a class="header__link_plain" href="#">главная</a>
           </li>
           <li class="header__links-list">
@@ -30,7 +30,9 @@
           src="./images/logo-black.svg"
           alt="Логотип"
       /></a>
-      <address class="address">
+      <address class="address address__justify-end"> 
+        <!-- Не знаю, как ещё сделать так, чтобы он в гриде прижался вправо, только доп классом. Зато получился один класс для адреса.
+         Также, в макете у двух адресов разная ширина и перенос букв, надеюсь, для этого не надо делать для них два разных класса для ширины -->
         <a class="address__link" href="tel:+99995555555">+9 999 555 5555</a>
         <a class="address__link" href="mailto:info@sobaka.ge">info@sobaka.ge</a>
         <p>наб. Принсенграхт 263- 265, Амстердам</p>
@@ -56,15 +58,15 @@
           <li class="lots__card-list-item">
             <a class="card-link" href="#">
               <article class="card card_type_film">
-                <h2 class="card__title">
+                <!-- Тут в прошлый раз случайно сделал второго уровня. Карточки в секциях — это H3 -->
+                <h3 class="card__title">
                   Фильм режиссёра, который бросил киношколу
-                </h2>
+                </h3>
                 <p class="card__text">
                   Не просто бросил, а ушёл с первой лекции. Какой была бы ваша
                   ставка, если бы вы не знали, что режиссёр — Пол Томас
                   Андерсон?
                 </p>
-                <div class="overlay"></div>
               </article>
             </a>
           </li>
@@ -106,9 +108,11 @@
         <a class="lots__look-more-link" href="#">посмотреть больше</a>
       </section>
       <section id="about" class="about">
-        <div class="about__logo"></div>
+        <div class="about__logo">
+          <img class="about__logo-image" src="/images/logo-white.svg" alt="Логотип">
+        </div>
         <div class="about__description-text">
-          <h3 class="about__title">Об аукционе</h3>
+          <h2 class="about__title">Об аукционе</h2>
           <div class="about__text">
             <p>
               Здесь вы не встретите очередное пафосное собрание невероятно
@@ -131,7 +135,7 @@
       </section>
     </main>
     <footer class="footer">
-      <address class="footer__address address__text">
+      <address class="address">
         <a class="address__link" href="tel:+99995555555">+9 999 555 5555</a>
         <a class="address__link" href="mailto:info@sobaka.ge">info@sobaka.ge</a>
         <p>наб. Принсенграхт 263- 265, Амстердам</p>
@@ -144,7 +148,7 @@
           <li class="footer__menu-list-item">
             <a class="footer__menu-link" href="#lots">посмотреть лоты</a>
           </li>
-          <li class="footer__menu-list-item footer__menu-link">
+          <li class="footer__menu-list-item">
             <a class="footer__menu-link" href="#about">об аукционе</a>
           </li>
         </ul>

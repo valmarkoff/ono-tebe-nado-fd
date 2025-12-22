@@ -21,13 +21,16 @@
   list-style: circle;
 }
 
+.header__links-list__no-bullit {
+  list-style: none;
+}
+
 .header__link {
   border-bottom: 1px solid black;
   text-decoration: none;
 }
 
 .header__link_plain {
-  list-style: none;
   text-decoration: none;
 }
 
@@ -43,9 +46,6 @@
   max-width: 240px;
 
   align-items: flex-start;
-  justify-self: end;
-
-  overflow-wrap: break-word;
 
   font-style: normal;
   font-weight: 400;
@@ -53,6 +53,10 @@
   line-height: 25px;
 
   text-decoration: none;
+}
+
+.address__justify-end {
+  justify-self: end;
 }
 
 .address__text {
@@ -179,7 +183,6 @@
 }
 
 .card-link {
-  height: 100%;
   text-decoration: none;
 }
 
@@ -188,48 +191,44 @@
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  position: relative;
+
+  padding: 48px 40px;
+
+  background-size: cover;
+  background-position: center;
+  /* Надеюсь, на этот раз вас правильно понял про размещение повторяющихся свойств в карточках. Если неправильно, можете расписать подробнее?*/
 }
 
 .card_type_film {
   background-image: linear-gradient(rgb(0 0 0 / 0.6), rgb(0 0 0 / 0.6)),
     url(../images/card-lot-01.jpg);
-  background-size: cover;
-  background-position: center;
 }
 
 .card_type_book {
   background-image: linear-gradient(rgb(0 0 0 / 0.6), rgb(0 0 0 / 0.6)),
     url(../images/card-lot-02.jpg);
-  background-size: cover;
-  background-position: center;
 }
 
 .card_type_picture {
   background-image: linear-gradient(rgb(0 0 0 / 0.6), rgb(0 0 0 / 0.6)),
     url(../images/card-lot-03.jpg);
-  background-size: cover;
-  background-position: center;
 }
 
 .card__title {
-  padding: 48px 40px 0;
   font-weight: 700;
   font-size: 22px;
   line-height: 120%;
   text-decoration: underline;
   text-transform: uppercase;
   color: #ffffff;
-  z-index: 1;
 }
 
 .card__text {
-  padding: 0 40px 48px;
   font-weight: 400;
   font-size: 20px;
   line-height: 120%;
   color: #ffffff;
-  z-index: 1;
+  margin-top: auto;
 }
 
 .lots__look-more-link {
@@ -262,11 +261,12 @@
   width: 240px;
   background-color: #000000;
   border-radius: 100%;
+}
 
-  background-image: url(../images/logo-white.svg);
-  background-size: 60%;
-  background-position: center;
-  background-repeat: no-repeat;
+.about__logo-image {
+  height: 114px;
+  width: 148px;
+  background-image: url();
 }
 
 .about__description-text {
